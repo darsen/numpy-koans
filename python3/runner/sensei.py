@@ -66,7 +66,7 @@ class Sensei(MockableTestResult):
                     table.append(tup)
 
         if table:
-            return sorted(table)
+            return sorted(table, key=lambda item: item[2])
         else:
             return None
 

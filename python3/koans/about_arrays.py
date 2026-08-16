@@ -12,7 +12,7 @@ class AboutArrays(Koan):
         #
         #   http://bit.ly/about_asserts
 
-        self.assertTrue(True)  # This should be True
+        self.assertTrue(____)  # This should be True
 
     def test_array_to_numpy_array_and_back(self):
         numpy_array = array([[1,2],[3,4]])
